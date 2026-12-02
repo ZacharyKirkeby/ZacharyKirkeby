@@ -19,32 +19,19 @@
 ![](https://img.shields.io/badge/Shell-Bash-informational?style=plastic&logo=gnu-bash&logoColor=c792ea&labelColor=011627&color=7fdbca)
 ![](https://img.shields.io/badge/Tools-Git-Informational?style=plastic&logo=Git&logoColor=c792ea&labelColor=011627&color=7fdbca)
 ![](https://img.shields.io/badge/Tools-Docker-Informational?style=plastic&logo=Docker&logoColor=c792ea&labelColor=011627&color=7fdbca)
-![](https://img.shields.io/badge/TryHackMe-Informational?style=plastic&logo=TryhackMe&link=https%3A%2F%2Ftryhackme.com%2Fp%2FiRaccPro&logoColor=c792ea&labelColor=011627&color=7fdbca)
 ![](https://img.shields.io/badge/LinkedIn-Informational?style=plastic&logo=linkedIn&logoColor=c792ea&labelColor=011627&color=7fdbca)
-![](https://img.shields.io/badge/HackTheBox-Informational?style=plastic&logo=HackTheBox&link=https://app.hackthebox.com/profile/1401235&logoColor=c792ea&labelColor=011627&color=7fdbca)
 
 </div>
 
 
 I'm Zach, I am a computer science student at Purdue University, with a specialization in systems and security. I'm an aspiring security researcher and embedded software engineer. My interests primarily focus on cybersecurity, particularly red team operations within industrial control systems and low level systems. I mostly design tools for examining and modeling vulnerabilities and system behaviors, but I also have plenty of scripts from my side projects and from competitions. 
 
-<div align="center">
-<img src="https://tryhackme-badges.s3.amazonaws.com/iRaccPro.png" alt="TryHackMe">
-<img src="http://www.hackthebox.eu/badge/image/1401235" alt="HTB">
 
-[tryhackme]: https://tryhackme.com/p/iRaccPro
-
-</div>
-
-## My Github Stats
-
-<div align="center">
-  
-[![Zach's GitHub stats](https://github-readme-stats.vercel.app/api?username=ZacharyKirkeby&show_icons=true&theme=nightowl&count_private=true)
-</div>
+## my GitHub Statistics
 
 <div align="center">
 
-[![Top Langs](https://github-readme-stats-j5r9dc9kn-iraccpro.vercel.app/api/top-langs/?username=ZacharyKirkeby&layout=donut&&show_icons=true&theme=nightowl&exclude_repo=github-readme-stats&langs_count=12)](https://github.com/ZacharyKirkeby/github-readme-stats)
-</div>
+<img height="180" src="./assets/stats.svg" alt="GitHub Statistics" />
+<img height="180" src="./assets/top-langs.svg" alt="Top Languages" />
 
+</div>
